@@ -12,6 +12,11 @@ Build a binary classification model to predict creditworthiness (Good Risk = 1 v
 - **Class Distribution:** 70% Good, 30% Bad (imbalanced)
 - **Saved locally:** `./data/german_credit.csv`
 
+## Project Highlights
+- **End-to-End Pipeline:** From raw data acquisition to model deployment (pickled pipeline).
+- **Leakage Prevention:** Careful ordering of SMOTE and scaling to avoid information leakage from the test set.
+- **Business Alignment:** Threshold optimization using Youden's J statistic to balance the cost of false positives vs. false negatives.
+
 ## Pipeline
 1. Feature engineering (Credit_per_Month, Is_Young_Borrower)
 2. Target remapping (2 to 0 for Bad Risk)
@@ -98,12 +103,12 @@ Open `Credit_Scoring_Project.ipynb` in Jupyter/Colab and run all cells.
 ```
 CodeAlpha_CreditScoring/
 +-- Credit_Scoring_Project.ipynb   # Main notebook
-+-- Requriment.txt                 # Python dependencies
++-- requirements.txt               # Python dependencies
 +-- data/
 |   +-- german_credit.csv          # Dataset
 +-- models/
 |   +-- best_model.pkl             # Saved pipeline (model + scaler + metadata)
-+-- assests/
++-- assets/
 |   +-- class_balance.png
 |   +-- correlation_heatmap.png
 |   +-- roc_curve.png
